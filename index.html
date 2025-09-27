@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=no">
+  <title>Document</title>
+  <!--    font-awesome   -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+  <!--    bootstrap   -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+
+  <!--    css   -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+
+</head>
+
+<body>
+  <header>
+
+
+    <nav class="navbar navbar-dark bg-white p-2 fixed-top">
+      <div class="container-fluid position-relative d-flex justify-content-between">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.png" alt="Brand Logo">
+        </a>
+        <button class="navbar-toggler" type="button" onclick="toggleNavbar()">
+          <span class="t-icon">
+            <i class="fa-solid fa-bars"></i>
+          </span>
+        </button>
+
+        <div id="navbarMenu" class="navbar-collapse ">
+          <ul class="navbar-nav row_flex p-0 gap-3 justify-content-center">
+            <li class="nav-item font-weight-bold">
+              <a class="nav-link" href="#timesection">Time</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#TOPICS">Topics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#host">Host</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#FEEDBACK">Feedback</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">Faq</a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+
+    <div class="container">
+      <div class="row d-flex justify-content-between">
+        <!-- First Column: Content -->
+        <div class="col-xl-9 col-md-12">
+          <div class="text-left">
+            <h6 class="date">26th OF</h6>
+            <h5 class="month">December</h5>
+            <h1 class="text">MEET THE GRAND E.COM <br>BUSINESS MASTER</h1>
+          </div>
+          <div class="picture col-xl-5 col-md-5 col-sm-5 d-flex align-items-center ">
+            <div class="image_1">
+              <img src="images/Prekeet ojha - Copy.png" alt="Prateek Ojha">
+            </div>
+
+            <div class="text_2">
+              <h4 class="name_">PRATEEK OJHA</h4>
+              <h5 class="position_s">FOUNDER</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Column: Content -->
+      <div class="col-xl-3 col-md-12">
+
+      </div>
+    </div>
+    </div>
+
+
+  </header>
+
+
+
+  <section class="color" id="timesection">
+    <div class="container mt-3">
+      <div class="row d-flex justify-content-center flex-column">
+        <div class="col-xl-8 col-md-12 col-sm-12 text-center">
+          <div class="p-4 text-white">
+            <h1> <strong>The Webinar begins soon! Time left </strong> </h1>
+            </h1>
+          </div>
+
+        </div>
+        <div class="col-xl-7 col-md-12 col-sm-9">
+          <div class="countdown" id="countdown">
+
+          </div>
+          <div class="text-white d-flex justify-content-center flex-row g-row-3 mb-4 border_dot p-2 ">
+            <h5 class="mt-1"><strong>Time</strong> - 7 pm </h5>
+            <h5><i class="fa-solid fa-minus mt-1" style="transform: rotate(90deg); height: 28px;"></i></h5>
+            <h5 class="mt-1"><strong>Workshop</strong> - Zoom </h5>
+            <h5> <i class="fa-solid fa-minus mt-1" style="transform: rotate(90deg); height: 28px;"></i> </h5>
+            <h5 class="mt-1"><strong>Language</strong> - Hindi / English </h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="TOPICS">
+    <div class="container">
+      <div class="row d-flex justify-content-center flex-column text-center">
+        <div class="col-xl-12 col-md-12 col-sm-12">
+          <div class="text_3 mt-5">
+            <h1><strong>WHAT YOU WILL LEARN </strong></h1>
+            <h1><strong>Topics that will be Covered in this Webinar </strong></h1>
+
+          </div>
+          <div class="start d-flex justify-content-center flex-row mt-5">
+
+            <h1><strong>Start</strong></h1>
+            <h1><i class="fa-solid fa-arrow-right-long" style="color:#d33a02;"></i></h1>
+            <h1><strong>Build</strong></h1>
+            <h1><i class="fa-solid fa-arrow-right-long" style="color:#d33a02;"></i></h1>
+            <h1><strong>Grow</strong></h1>
+
+
+          </div>
+        </div>
+        <div class="d-flex justify-content-between flex-row mt-5 gap-3 mb-4 flex-wrap col-xl-12">
+          <div class="card p-3 text-left ">
+            <h5 class="mt-2">Start</h5>
+            <h5>(Identify Winning Products)</h5>
+            <div class="card_content p-2">
+              <h5 class="mt-5"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px;"></i> About dropshipping and market
+                place.</h5>
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px"></i> How amazon dropshipping works in
+                India. </h5>
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px"></i> About dropshipping and market
+                place. </h5>
+            </div>
+          </div>
+
+          <div class="card p-3 text-left">
+            <h5 class="mt-2">Build</h5>
+            <h5>(Launch Your Store)</h5>
+            <div class="card_content p-2">
+              <h5 class="mt-5"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px;"></i> Launch your online store for as
+                little as ₹20 per month.</h5>
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px"></i> Boost Conversion Rates with an
+                Optimized Cash on Delivery (COD) Form.</h5>
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px"></i> Maximize AOV with My Proven
+                Upselling Tactics. </h5>
+            </div>
+          </div>
+
+          <div class="card p-3 text-left">
+            <h5 class="mt-2">Grow</h5>
+            <h5>(Drive Sales, Reduce RTO, <br> and Scale Effectively)</h5>
+            <div class="card_content p-2">
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px;"></i> Drive Instant Sales with My
+                Facebook Ads Strategies.</h5>
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px"></i> Implement My Proven RTO
+                Reduction Techniques to Survive <br>in the Indian E-commerce Market.</h5>
+              <h5 class="mt-3"><i class="fa-solid fa-location-arrow"
+                  style="color: white; transform: rotate(45deg); margin-left: 0px;"></i> Maximize AOV with My Proven
+                Upselling Tactics. </h5>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    </div>
+    </div>
+  </section>
+
+  <section id="host">
+    <div class="container">
+      <din class="row d-flex justify-content-center flex-column">
+        <div class="col-xl-12 mt-5 text-center">
+          <h1> <strong>ABOUT THE HOST</strong></h1>
+        </div>
+        <div class="col-xl-12 mt-4 col-md-12 col-sm-12">
+          <div class="d-flex justify-content-between flex-row text-left m-0 flex-wrap">
+            <div class="host_content col-xl-6 col-md-6 col-sm-12">
+              <h2><strong>PRATEEK OJHA</strong></h2>
+              <h5 class="mb-2 border-b font-weight-bold">FOUNDER</h5>
+              <p>Prateek Ojha, an alumnus of the prestigious IIM Lucknow, is the Founder of Delberto, India’s first
+                dropshipping platform. With a mission to empower small businesses, artisans, and communities, he has
+                pioneered innovative solutions like the ‘Bespokify’ model, enabling sellers to start and scale online
+                businesses seamlessly, including integration with platforms like Amazon.</p>
+              <p>Drawing on his IIM Lucknow expertise, Prateek combines strategic vision with a passion for
+                sustainability and inclusive growth, driving Delberto’s efforts to transform eCommerce for marginalized
+                communities.</p>
+              <p>Join Prateek in Delberto’s dropshipping webinar to discover actionable strategies for building a
+                successful online business.</p>
+            </div>
+            <div class="host_image col-xl-6 col-md-6 col-sm-12 d-flex justify-content-center align-items-center">
+              <img src="images/Prekeet ojha.png" alt="Prateek Ojha" class="img-fluid rounded">
+            </div>
+          </div>
+
+
+        </div>
+      </din>
+    </div>
+  </section>
+
+  <section class="color" id="number_section">
+    <div class="container">
+      <div class="row d-flex justify-content-between flex-row mt-5 text-white g-3 all-w">
+        <div class="col-xl-3 col-md-3 col-sm-auto d-flex flex-row align-items-center text-left">
+          <h1 class="text-large"> <strong>15</strong></h1>
+          <h4 class="text-small ms-2 mt-2">SKILLED <br> ACCOUNT <br> MANAGERS</h4>
+        </div>
+        <div class="col-xl-3 col-md-3 col-sm-auto d-flex flex-row align-items-center text-left">
+          <h1 class="text-large"> <strong>2</strong></h1>
+          <h4 class="text-small ms-2">DAYS OF FULL <br> INSPIRATION</h4>
+        </div>
+        <div class="col-xl-3 col-md-3 col-sm-auto d-flex flex-row align-items-center text-left">
+          <h1 class="text-large"> <strong>5+</strong></h1>
+          <h4 class="text-small ms-2">E.COM <br> PLATFORMS</h4>
+        </div>
+        <div class="col-xl-3 col-md-3 col-sm-auto d-flex flex-row align-items-center text-left">
+          <h1 class="text-large"> <strong>2X</strong></h1>
+          <h4 class="text-small ms-2">GROWTH IN <br> INDUSTRY</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="FEEDBACK">
+    <div class="container">
+      <div class="row d-flex justify-content-center flex-column text-center mt-5">
+        <div class="col-xl-12 col-md-12 col-sm-12 mb-2">
+          <h1><strong>CUSTOMER FEEDBACK'S</strong></h1>
+        </div>
+
+        <div id="customerReviewCarousel" class="carousel slide mt-5 mb-5" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slider 1 -->
+            <div class="carousel-item active">
+              <div class="p-5 text-center">
+                <i class="fa-solid fa-quote-right edit"></i>
+                <div class="review-card mx-auto">
+                  <p>"Highly satisfied! The team was skilled, supportive, and delivered excellent results."</p>
+                  <h5>...John Doe</h5>
+                </div>
+                <i class="fa-solid fa-quote-left edit-1"></i>
+              </div>
+            </div>
+
+            <!-- Slider 2 -->
+            <div class="carousel-item">
+              <div class="p-5 text-center">
+                <i class="fa-solid fa-quote-right edit"></i>
+                <div class="review-card mx-auto">
+                  <p>"The support team was incredibly helpful, and the experience was fantastic!"</p>
+                  <h5>...Jane Smith</h5>
+                </div>
+                <i class="fa-solid fa-quote-left edit-1"></i>
+              </div>
+            </div>
+
+            <!-- Slider 3 -->
+            <div class="carousel-item">
+              <div class="p-5 text-center">
+                <i class="fa-solid fa-quote-right edit"></i>
+                <div class="review-card mx-auto">
+                  <p>"Truly impressed! The team was efficient, and ensured outstanding outcomes."</p>
+                  <h5>...Emily Johnson</h5>
+                </div>
+                <i class="fa-solid fa-quote-left edit-1"></i>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#customerReviewCarousel"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true">
+            </span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#customerReviewCarousel"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true">
+            </span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+
+  <!--
+FAQ Section -->
+  <section id="faq" class="main_image">
+
+    <div class="container">
+      <div class="row d-flex justify-content-center text-center">
+        <div class="col-xl-10 col-md-10 col-sm-10">
+          <div class="faq_heading">
+            <h1> <strong>Frequently Asked Questions</strong> </h1>
+
+
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-start flex-column gap-2  mt-5 mb-5">
+          <div class="col-xl-10 col-md-12 col-sm-12">
+
+            <div class="accordion">
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h5>Enrollment fee is onetime or has any validity?</h5>
+                </div>
+                <div class="accordion-content show">
+                  <p> <strong> Ans:- For the lifetime for the Amazon</strong>
+                  </p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h5>How many days will take to list all the products?
+                  </h5>
+                </div>
+                <div class="accordion-content">
+                  <p> <strong> Ans:- Its a countinous process.</strong>
+                  </p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h5><strong>Would you create Store Page also?
+                    </strong></h5>
+                </div>
+                <div class="accordion-content">
+                  <p><strong> Ans:- Yes</strong>
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h5><strong>Any risk to list the product under Generic?
+                    </strong></h5>
+                </div>
+                <div class="accordion-content">
+                  <p><strong> Ans:- Not exactly </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h5><strong>Customer returns solution for this?
+                    </strong></h5>
+                </div>
+                <div class="accordion-content">
+                  <p><strong> Ans:- Account manager will do safty claim.</strong>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <div class="container">
+      <div class="row justify-content-center flex-column mt-2 mb-2">
+
+        <div class="col-xl-10 col-md-10 col-sm-10 text-center d-flex justify-content-center align-items-center gap-3">
+          <h1><strong>Scan & Pay</strong></h1>
+          <h1><i class="fa-solid fa-arrow-right-long" style="color:#d33a02;"></i></h1>
+          <h1><strong>Fill the form</strong></h1>
+        </div>
+
+        <div class="d-flex justify-content-between flex-row flex-wrap  align-items-center text-center ">
+
+          <div class="col-xl-5 col-md-6 col-sm-10 payment ">
+            <img src="images/1000_F_468084889_jVY5deQe43L7JQRtsQb1UEFerg3OkQVx.jpg" alt="">
+          </div>
+          <div class="col-xl-5 col-md-6 col-sm-12">
+
+            <form class="form" action="submit_form.php" method="POST" enctype="multipart/form-data">
+              <p class="title"> Register </p>
+              <div class="d-flex  gap-1">
+                <label>
+                  <input required="" placeholder="" type="text" class="input" id="first_name">
+                  <span>Firstname<span style="color: red;">*</span></span>
+                </label>
+
+                <label>
+                  <input required="" placeholder="" type="text" class="input" id="last_name">
+                  <span>Lastname<span style="color: red;">*</span></span>
+                </label>
+              </div>
+
+              <label>
+                <input required="" placeholder="" type="tel" class="input" id="phone_number">
+                <span>Phone Number<span style="color: red;">*</span></span>
+              </label>
+
+              <label>
+                <input required="" placeholder="" type="email" class="input" id="email">
+                <span>Email<span style="color: red;">*</span></span>
+              </label>
+
+              <label>
+                <input required="" placeholder="" type="file" class="input" id="file">
+                <span class="t-left">Payment Screenshot<span style="color: red;">*</span></span>
+              </label>
+
+              <label>
+                <select required="" class="input" id="state">
+                  <option value="" disabled selected></option>
+                  <option value="Andhra Pradesh">Andhra Pradesh</option>
+                  <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                  <option value="Assam">Assam</option>
+                  <option value="Bihar">Bihar</option>
+                  <option value="Chhattisgarh">Chhattisgarh</option>
+                  <option value="Goa">Goa</option>
+                  <option value="Gujarat">Gujarat</option>
+                  <option value="Haryana">Haryana</option>
+                  <option value="Himachal Pradesh">Himachal Pradesh</option>
+                  <option value="Jharkhand">Jharkhand</option>
+                  <option value="Karnataka">Karnataka</option>
+                  <option value="Kerala">Kerala</option>
+                  <option value="Madhya Pradesh">Madhya Pradesh</option>
+                  <option value="Maharashtra">Maharashtra</option>
+                  <option value="Manipur">Manipur</option>
+                  <option value="Meghalaya">Meghalaya</option>
+                  <option value="Mizoram">Mizoram</option>
+                  <option value="Nagaland">Nagaland</option>
+                  <option value="Odisha">Odisha</option>
+                  <option value="Punjab">Punjab</option>
+                  <option value="Rajasthan">Rajasthan</option>
+                  <option value="Sikkim">Sikkim</option>
+                  <option value="Tamil Nadu">Tamil Nadu</option>
+                  <option value="Telangana">Telangana</option>
+                  <option value="Tripura">Tripura</option>
+                  <option value="Uttar Pradesh">Uttar Pradesh</option>
+                  <option value="Uttarakhand">Uttarakhand</option>
+                  <option value="West Bengal">West Bengal</option>
+                  <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                  <option value="Chandigarh">Chandigarh</option>
+                  <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu
+                  </option>
+                  <option value="Delhi">Delhi</option>
+                  <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                  <option value="Ladakh">Ladakh</option>
+                  <option value="Lakshadweep">Lakshadweep</option>
+                  <option value="Puducherry">Puducherry</option>
+                </select>
+                <span>State <span style="color: red;">*</span></span>
+              </label>
+
+
+              <button class="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+        </din>
+      </div>
+  </section>
+
+
+  <section class="bg-dark">
+    <div class="container">
+      <div class="row d-flex justify-content-center">
+        <div class="col-xl-12 col-md-12 col-sm-12 text-white text-center mt-2">
+          <h6 style="font-size: 10px;"> <i class="fa-regular fa-copyright"></i> Copyright 2024 delberto.com. All rights
+            reserved.</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+  </script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

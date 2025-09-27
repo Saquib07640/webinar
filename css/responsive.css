@@ -1,0 +1,538 @@
+@media (max-width: 1024px) {
+  .picture {
+    gap: 8px;
+  }
+
+
+
+  .color h1 {
+    font-size: 2rem;
+  }
+
+  .countdown {
+    font-size: 1.5rem;
+  }
+
+
+
+  .color .p-4 {
+    padding: 20px 10px;
+  }
+
+  .border_dot {
+    flex-wrap: wrap;
+  }
+
+
+
+
+
+
+  .countdown span.number {
+    font-size: 4.2rem;
+    font-weight: bold;
+  }
+
+  .countdown span.unit {
+    font-size: 1rem;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    margin-top: -5px;
+  }
+
+  .card {
+    width: 40%;
+
+  }
+
+  .host_image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+
+  .host_content p {
+    padding: 10px 0;
+  }
+
+
+
+
+
+
+}
+
+/* Tablet view */
+
+@media (max-width: 992px) {
+  .text {
+    font-size: 2rem;
+  }
+
+  .month {
+    font-size: 1.8rem;
+  }
+
+  .date {
+    font-size: 1rem;
+  }
+
+  .image_1 {
+    width: 80px;
+    height: 80px;
+  }
+
+  .navbar-collapse {
+    width: 80%;
+  }
+
+  .picture {
+    gap: 5px;
+  }
+
+  .postion_s {
+    font-weight: 400;
+    margin-top: -8px;
+    font-size: 0.8rem;
+  }
+
+  .row_flex {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+
+  .row_flex {
+    flex-direction: row;
+    margin-top: 50px;
+    width: 380px;
+  }
+
+
+
+
+  .navbar-collapse {
+    position: fixed;
+    right: -500px;
+    top: 100px;
+
+  }
+
+
+
+  .navbar-collapse.show {
+    right: 13px;
+  }
+
+  #navbarMenu {
+    width: auto;
+  }
+
+  .navbar-dark .navbar-nav .nav-link {
+    color: black;
+    text-align: left;
+
+  }
+
+  .card {
+    width: 45%;
+
+  }
+
+  .host_image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+
+  .host_content p {
+    padding: 10px 0;
+  }
+
+
+  .text-large strong {
+    font-size: 4rem;
+  }
+
+  .edit-1 {
+    left: 190px;
+  }
+
+  .edit {
+    right: 190px;
+  }
+
+  .carousel-control-prev {
+    left: 70px;
+  }
+
+  .carousel-control-next {
+    right: 70px;
+  }
+
+  .payment {
+    margin-bottom: 20px;
+  }
+
+  .payment img {
+    width: 350px;
+    max-width: 500px;
+    height: 350px;
+  }
+
+  .form label .input:placeholder-shown+span {
+
+    font-size: 0.7em;
+  }
+
+  .form label .input+span {
+
+    font-size: 0.7em;
+
+  }
+
+
+
+}
+
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .text {
+    font-size: 1.8rem;
+  }
+
+  .month {
+    font-size: 1.5rem;
+  }
+
+  .date {
+    font-size: 0.9rem;
+  }
+
+  .picture {
+    gap: 5px;
+  }
+
+  .image_1 {
+    width: 70px;
+    height: 70px;
+    margin-left: 0;
+  }
+
+  .name_ {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-top: 13px;
+  }
+
+  .position_s {
+    font-size: 0.8rem;
+  }
+
+  .row_flex {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+
+  .row_flex {
+    flex-direction: row;
+    margin-top: 50px;
+    width: 380px;
+  }
+
+
+
+
+  .navbar-collapse {
+    position: fixed;
+    right: -500px;
+    top: 100px;
+
+  }
+
+
+
+  .navbar-collapse.show {
+    right: 13px;
+  }
+
+  #navbarMenu {
+    width: auto;
+  }
+
+  .navbar-dark .navbar-nav .nav-link {
+    color: black;
+    text-align: left;
+
+  }
+
+
+
+
+  .color h1 {
+    font-size: 1.7rem;
+  }
+
+  .countdown {
+    font-size: 1.2rem;
+  }
+
+  .border_dot h5 {
+    font-size: 18px;
+  }
+
+  .border_dot {
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+
+  .countdown span.number {
+    font-size: 4.2rem;
+    font-weight: bold;
+  }
+
+  .countdown span.unit {
+    font-size: 1rem;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    margin-top: -5px;
+  }
+
+
+  .card {
+    width: 1000%;
+
+  }
+
+  .host_image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+
+  .host_content p {
+    padding: 10px 0;
+  }
+
+
+  .text-large strong {
+    font-size: 3rem;
+  }
+
+  .text-small {
+    font-size: 0.6rem;
+    margin-top: 20px;
+    font-weight: 700;
+  }
+
+  .edit-1 {
+    left: 110px;
+  }
+
+  .edit {
+    right: 110px;
+  }
+
+  .carousel-control-prev {
+    left: -20px;
+  }
+
+  .carousel-control-next {
+    right: -20px;
+  }
+
+  .review-card {
+    max-width: 530px;
+  }
+
+
+
+
+  .accordion-header h5 {
+    margin-left: 10px;
+    font-size: 1rem;
+
+  }
+
+  .accordion-content p {
+
+    text-align: left;
+    margin-left: 10px;
+  }
+
+  .accordion-content {
+    background-color: white;
+    display: none;
+    color: black;
+    padding: 10px 0 10px 10px;
+  }
+
+  .payment img {
+    width: 400px;
+    max-width: 500px;
+    height: 400px;
+  }
+
+  .form label .input:placeholder-shown+span {
+
+    font-size: 0.8em;
+  }
+
+  .form label .input+span {
+
+    font-size: 0.8em;
+
+  }
+}
+
+@media (max-width: 576px) {
+  .text_2 {
+    margin-bottom: 0px;
+    margin-left: -160px;
+    margin-top: 10px;
+
+
+  }
+
+  .row_flex {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+
+  .row_flex {
+    flex-direction: row;
+    margin-top: 50px;
+    width: 380px;
+  }
+
+
+
+
+  .navbar-collapse {
+    position: fixed;
+    right: -500px;
+    top: 100px;
+
+  }
+
+
+  .nav-item {
+    padding: 5px 2px;
+    width: 100%;
+  }
+
+  .nav-link {
+    padding: 2px;
+    width: 100%;
+  }
+
+  #navbarMenu {
+    width: 100%;
+  }
+
+  .navbar-collapse.show {
+    right: 0px;
+  }
+
+  .navbar-dark .navbar-nav .nav-link {
+    color: black;
+    text-align: left;
+
+  }
+
+  #number_section .row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .col-sm-auto {
+    flex: 0 0 auto;
+    width: 180px;
+  }
+
+  .text-large strong {
+    font-size: 5rem;
+  }
+
+  .text-small {
+    font-size: 0.7rem;
+  }
+
+  .edit-1 {
+    left: 70px;
+    font-size: 3rem;
+    top: 25px;
+  }
+
+  .edit {
+    right: 70px;
+    font-size: 3rem;
+    top: 220px;
+  }
+
+
+  .carousel-control-prev {
+    left: 0;
+  }
+
+  .carousel-control-next {
+    right: 0;
+  }
+
+
+  .faq_heading h1 {
+    font-size: 1.6rem;
+  }
+
+  .accordion-header h5 {
+    font-size: 1.2rem;
+    margin-left: 10px
+  }
+
+  .accordion-content p {
+    font-size: 0.85rem;
+    text-align: left;
+    margin-left: 10px;
+  }
+
+  .accordion-item {
+    padding: 10px;
+    width: auto;
+    margin-bottom: 10px;
+    box-shadow: 0px 2px 2px gray;
+    border-radius: 20px;
+  }
+
+  .accordion-header h5 {
+    margin-left: 10px;
+    font-size: 0.9rem;
+    padding: 0px 30px 0 0;
+
+  }
+
+  .accordion-content p {
+
+    text-align: left;
+    margin-left: 10px;
+  }
+
+  .accordion-content {
+    background-color: transparent;
+    display: none;
+    color: black;
+    padding: 10px 0 10px 10px;
+  }
+
+  .payment img {
+    min-width: 250px;
+    width: 300px;
+    max-width: 500px;
+    height: 300px;
+  }
+}
